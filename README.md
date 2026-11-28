@@ -3,6 +3,7 @@
 Data Mining Labs project — mining a real network with **Neo4j, Cypher and the Graph Data Science (GDS) library**.
 
 **Team:** Fahd Chaib · Abdallah Alnajjar · Mohamed Taha El Azizi
+
 **Lecturer and lab instructor:** Prof. Berkani Safaa
 
 ## The question
