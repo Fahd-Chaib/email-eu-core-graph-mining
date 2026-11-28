@@ -70,3 +70,9 @@ The notebook uses `communities_from_neo4j.csv` when it is present, so its figure
 - J. Leskovec, J. Kleinberg, C. Faloutsos. *Graph Evolution: Densification and Shrinking Diameters.* ACM TKDD, 2007.
 - H. Yin, A. Benson, J. Leskovec, D. Gleich. *Local Higher-order Graph Clustering.* KDD 2017.
 - Neo4j Graph Data Science documentation.
+
+## Contributors
+
+- Fahd Chaib
+- Abdallah Alnajjar
+- Mohamed Taha El Azizi
